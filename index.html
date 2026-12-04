@@ -39,6 +39,14 @@ h1 em{font-style:normal;color:var(--g);text-shadow:0 0 28px rgba(34,255,94,.35)}
 .visual{position:relative}
 .photo{width:100%;border-radius:22px;border:1px solid var(--line);display:block;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;filter:saturate(1.05)}
 .print{position:absolute;left:-26px;bottom:-34px;width:68%;border-radius:14px;border:2px solid rgba(34,255,94,.7);box-shadow:0 18px 50px rgba(0,0,0,.65),0 0 30px rgba(34,255,94,.25)}
+.chart{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#07090c;padding:22px 22px 18px;aspect-ratio:626/479}
+.chart .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:.22;filter:grayscale(.2)}
+.ch-top{position:relative;display:flex;justify-content:space-between;font-size:14px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ch-top span{color:var(--g);font-weight:600}
+.ch-svg{position:relative;width:100%;height:72%;margin-top:10px;display:block}
+.ch-svg .ln{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ch-bot{position:relative;color:var(--mut);font-size:13px;margin-top:10px}
 .tag{position:absolute;right:14px;top:14px;background:rgba(5,7,10,.78);backdrop-filter:blur(6px);border:1px solid rgba(34,255,94,.4);color:var(--g);font-size:12px;font-weight:800;padding:6px 10px;border-radius:10px}
 section{padding:64px 0}
 h2{font-size:clamp(24px,4.6vw,38px);font-weight:900;text-transform:uppercase;line-height:1.08;text-align:center;letter-spacing:-.01em}
@@ -95,9 +103,25 @@ footer b{color:#aeb7c2;display:block;margin-bottom:6px;letter-spacing:.06em}
   <a class="btn cta" href="https://t.me/+7NSF6ZahiBc5ZjQx">Entrar no grupo grátis ➜</a>
  </div>
  <div class="visual">
-  <img class="photo" src="img/denis.jpg" alt="Denis" width="720" height="720">
-  <span class="tag">● AO VIVO NO GRUPO</span>
-  <img class="print" src="img/traderrush.jpg" alt="Booms na Trader Rush" loading="eager">
+  <div class="chart">
+   <img src="img/denis.jpg" alt="Denis" class="bgimg">
+   <div class="ch-top"><b>Indicador Método GR</b><span>SINAL NO GRÁFICO</span></div>
+   <svg viewBox="0 0 600 330" class="ch-svg" preserveAspectRatio="none">
+    <defs>
+     <linearGradient id="fa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+     <filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <g stroke="#ffffff" stroke-opacity=".07"><line x1="0" y1="60" x2="600" y2="60"/><line x1="0" y1="130" x2="600" y2="130"/><line x1="0" y1="200" x2="600" y2="200"/><line x1="0" y1="270" x2="600" y2="270"/><line x1="100" y1="0" x2="100" y2="330"/><line x1="220" y1="0" x2="220" y2="330"/><line x1="340" y1="0" x2="340" y2="330"/><line x1="460" y1="0" x2="460" y2="330"/></g>
+    <path class="ar" d="M0,262 L14,254 L26,258 L40,248 L52,252 L66,244 L78,246 L92,238 L104,241 L118,236 L132,226 L150,222 L162,212 L176,206 L188,198 L200,200 L214,186 L228,178 L240,180 L254,166 L268,158 L280,160 L294,146 L306,140 L320,142 L332,128 L346,120 L358,122 L372,108 L386,100 L398,102 L412,88 L426,80 L438,82 L452,68 L466,60 L478,62 L492,48 L506,40 L518,42 L532,30 L546,22 L560,14 L560,330 L0,330 Z" fill="url(#fa)"/>
+    <path class="ln" d="M0,262 L14,254 L26,258 L40,248 L52,252 L66,244 L78,246 L92,238 L104,241 L118,236 L132,226 L150,222 L162,212 L176,206 L188,198 L200,200 L214,186 L228,178 L240,180 L254,166 L268,158 L280,160 L294,146 L306,140 L320,142 L332,128 L346,120 L358,122 L372,108 L386,100 L398,102 L412,88 L426,80 L438,82 L452,68 L466,60 L478,62 L492,48 L506,40 L518,42 L532,30 L546,22 L560,14" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" filter="url(#gl)"/>
+    <circle cx="560" cy="14" r="6" fill="#fff" filter="url(#gl)"/>
+    <line x1="132" y1="226" x2="600" y2="226" stroke="#22ff5e" stroke-width="2" stroke-dasharray="7 7"/>
+    <circle cx="132" cy="226" r="13" fill="none" stroke="#22ff5e" stroke-width="3"/>
+    <path d="M125,229 L132,221 L139,229" fill="none" stroke="#22ff5e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="160" y="262" fill="#22ff5e" font-size="20" font-family="Inter,sans-serif" font-weight="600">ENTRADA</text>
+   </svg>
+   <div class="ch-bot">〰 Não é sorte. É método.</div>
+  </div>
  </div>
 </div></div>
 
